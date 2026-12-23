@@ -1,0 +1,7 @@
+import HowToProveIt.Ch3_Proofs.S1_ProofStrategies
+import HowToProveIt.Ch3_Proofs.S2_NegationsAndConditionals
+import HowToProveIt.Ch3_Proofs.S3_Quantifiers
+import HowToProveIt.Ch3_Proofs.S4_ConjunctionsAndBiconditionals
+import HowToProveIt.Ch3_Proofs.S5_Disjunctions
+import HowToProveIt.Ch3_Proofs.S6_ExistenceAndUniqueness
+import HowToProveIt.Ch3_Proofs.S7_MoreExamples

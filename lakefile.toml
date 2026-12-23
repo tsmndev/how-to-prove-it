@@ -1,0 +1,20 @@
+name = "how-to-prove-it"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["HowToProveIt"]
+allowNonModules = true # plain files importing Mathlib are fine here
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+weak.linter.style.header = false # no copyright header in every file
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.38.0-rc2"
+
+[[lean_lib]]
+name = "HowToProveIt"
