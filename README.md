@@ -4,6 +4,11 @@ This project will try to prove all the examples and exercises mentioned in the *
 
 **This is not a reference implementation**: I have currently started lean and I am a total beginner. The proofs might be unreadable or overengineered. Try to write those proofs yourselves and treat this project as an acomplishment of mine.
 
+## Important Details
+
+- I don't like the algeraic proofs. I will not solve them.
+- I will use every proof tactic I know, not just the proof tactics introduced on a chapter.
+
 ## Progress
 
 Status: ⬜ not started, 🚧 in progress, ✅ done.
